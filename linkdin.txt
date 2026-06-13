@@ -1,0 +1,38 @@
+🚀 Completed My End-to-End E-Commerce Data Engineering Project Using Databricks & PySpark
+
+Over the past few days, I built a complete Data Engineering pipeline using real-world E-Commerce datasets.
+
+🔹 Technologies Used:
+
+* Databricks
+* PySpark
+* Delta Lake
+* Python
+* SQL
+
+🔹 What I Implemented:
+✅ Bronze, Silver & Gold Architecture
+✅ Data Cleaning & Transformations
+✅ Delta Lake Storage
+✅ Joins & Business Aggregations
+✅ Gold Analytics Tables
+✅ Dashboard Visualizations
+✅ Revenue & Customer Insights
+
+🔹 Key Business Insights:
+
+* Order Status Analytics
+* Revenue by Payment Type
+* Top Customer Cities
+* Delivery Performance Metrics
+
+This project helped me gain hands-on experience with real ETL workflows and analytics engineering concepts.
+
+Excited to continue learning more about:
+
+* Incremental Loading
+* Delta MERGE
+* Workflow Automation
+* Real-Time Data Pipelines
+
+#DataEngineering #Databricks #PySpark #DeltaLake #BigData #ETL #Analytics #Python #SQL #Learning
